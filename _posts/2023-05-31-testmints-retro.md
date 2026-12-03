@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Testmints Retrospective (2022)
+description: How testmints grew out of the Coupling app, brought four-phase test structure to Kotlin, and evolved into a multiplatform testing library.
 image: assets/images/testmints-retro.jpeg
 tags:
 - testmints

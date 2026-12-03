@@ -2,6 +2,7 @@
 layout: post
 title: Looking Back, Part 2
 subtitle: Continuous Integration Metrics
+description: RoB Murdock revisits his model for measuring continuous integration and reflects on how teams can use it to understand their delivery process.
 image: assets/images/metrics-revisited.jpeg
 tags:
 - metrics
@@ -11,7 +12,7 @@ tags:
 ---
 In the foggy past of 2017, I wrote a short paper called "Metrics for Continuous Integration". It consists of a semiformal model of how software teams produce work, and how to use that model to measure things that have meaning.
 
-That paper is available [here.](https://github.com/robertfmurdock/TeamCoaching/blob/master/ContinuousIntegrationMetrics.md)
+Read the original paper, [Metrics for Continuous Integration]({% link ContinuousIntegrationMetrics.md %}).
 
 So let's read it again and see how it tracks with my current thinking!
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Kotlin Journey
+description: A firsthand account of adopting Kotlin, migrating the Coupling web app from TypeScript, and building Kotlin Multiplatform libraries.
 image: assets/images/KotlinGoGoGo.jpeg
 tags:
 - kotlin
