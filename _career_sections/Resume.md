@@ -54,7 +54,7 @@ C, Swift, C++, Python, SQL/NOSQL variants, CSS.
 
 ##### Extremely strong
 
-Gradle, Docker, multi-platform Kotlin, GraphQL, React, cloud deployment platforms (PCF, AWS ECS, Kubernetes-likes), serverless technology (AWS Lambda, GCF cloud functions), Webdriver, CSS, REST, Dropwizard, Spring, Oauth integrations, secure JWT provisioning.
+Kotlin (multi-platform), GraphQL, React, AI Development (Codex, Claude), Gradle, Docker, deployment platforms (AWS ECS, Kubernetes), serverless (AWS Lambda, GCF cloud functions), OAuth, JWTs, Webdriver, CSS, REST, Dropwizard, Spring.
 
 ##### Meaningful experience
 
@@ -73,7 +73,7 @@ Large-scale service architecture, public API design
 ### Career History
 
 Consulting Software Engineer - Continuous Excellence LLC 2023-present, primarily partnering with Liminal Arc. This includes work on:
-Legacy application rescue (Java, Flutter, C#, PHP). Security hardening. Mobile app development. Deployment process overhaul. Enabling over 4,000 new test cases on legacy systems.
+Legacy application rescue (Java, Flutter, C#, PHP). Security hardening. Mobile app development. Deployment process overhaul. Enabling >4,000 new test cases to support legacy system overhaul.
 
 Lead Software Engineer - Slang.ai 2022-2023. This includes work on:
 Natural language conversation AI functionality (the Slang Concierge) using GCP Dialogflow. Multiplatform Kotlin (JS/JVM), using React, KTOR and Micronaut. Streaming audio manipulation over telephony. Continuous delivery to live customers with rare errors.

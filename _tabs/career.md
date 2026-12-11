@@ -13,7 +13,7 @@ This is a collection of documents related to my career development, technical ph
 ### Career Documents & Materials
 
 - **[Resume & Experience](/career/Resume/)**  
-  20+ years of software engineering, technical leadership, legacy rescue, and agile coaching. Also available as [PDF](/Resume.pdf), [Word](/Resume.docx), and [Pages](/Resume.pages).
+  20+ years of software engineering, technical leadership, legacy rescue, and agile coaching. Also available as [PDF](/Resume.pdf) and [Word](/Resume.docx).
 
 - **[The Search for Meaningful Work](/career/MeaningfulWork/)**  
   Dimensions and criteria for meaningful work: building valuable products, cultivating resilient teams, and developing next-generation collaboration processes.
